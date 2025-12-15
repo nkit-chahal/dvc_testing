@@ -8,7 +8,7 @@ if not os.path.exists(data_dir):
 
 # Define 3 columns of data
 data = {
-    'Name': ['Alice', 'Bob', 'Charlie', 'David', 'Eve'],
+    'Name': ['moosa', 'Bob', 'Charlie', 'David', 'Eve'],
     'Age': [25, 30, 35, 40, 28],
     'City': ['New York', 'London', 'Paris', 'Tokyo', 'Berlin']
 }
